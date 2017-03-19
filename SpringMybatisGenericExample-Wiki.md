@@ -13,12 +13,12 @@ These instructions will get you a copy of the project up and running on your loc
 
 * [JDK-8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 * [Eclipse](https://www.eclipse.org/downloads/?)
+* [ermaster plugin](https://sourceforge.net/projects/ermaster/) to open the [db design file](https://github.com/cataclysmuprising/SpringMybatisGenericExample/tree/master/SpringMybatisGenericExample/data/db/design)
 * [Microsoft SQL Server(2014)](https://www.microsoft.com/en-US/download/details.aspx?id=42299)
 * [Maven](https://maven.apache.org/)
 
 
 ### Installing
-
 Go to the directory where you want to put the project source codes from Command prompt(Window) or Terminal(Unix) as
 ```
 C:\Users\John>cd workpace\myprojects
@@ -28,8 +28,13 @@ and run below commands to run the project.
 ```
 $ git clone https://github.com/cataclysmuprising/SpringMybatisGenericExample.git
 $ cd SpringMybatisGenericExample
-$ mvn clean test
 ```
+Connect your MSSQL Server and run the sql scripts file
+1. create_db.sql
+2. create_table.sql
+3. master_data.sql
+4. sample_data.sql
+from [scripts](https://github.com/cataclysmuprising/SpringMybatisGenericExample/tree/master/SpringMybatisGenericExample/data/db/scripts) folder
 
 ## Contributing
 
