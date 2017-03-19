@@ -1,87 +1,55 @@
-# Project Title
-
-One Paragraph of project description goes here
+# SpringMybatisGenericExample
+This project aim for absolute beginners of Spring and Mybatis integration. I hope this project may helps about the questions
+* How should I create a project (*core module* that I called) for a real-world project ?
+* How can I design maintainable,reuseable and easy to test ?
+* What things should be setup for real-world prject (caching,history support etc) ?
+* How to create [Generic Type](https://docs.oracle.com/javase/tutorial/java/generics/types.html) service layer and repository layer methods ?
 
 ## Getting Started
 
-These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See deployment for notes on how to deploy the project on a live system.
+These instructions will get you a copy of the project up and running on your local machine for development and testing purposes.
 
 ### Prerequisites
 
-What things you need to install the software and how to install them
+* [JDK-8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+* [Eclipse](https://www.eclipse.org/downloads/?)
+* [Microsoft SQL Server(2014)](https://www.microsoft.com/en-US/download/details.aspx?id=42299)
+* [Maven](https://maven.apache.org/)
 
-```
-Give examples
-```
 
 ### Installing
 
-A step by step series of examples that tell you have to get a development env running
-
-Say what the step will be
+Go to the directory where you want to put the project source codes from Command prompt(Window) or Terminal(Unix) as
+```
+C:\Users\John>cd workpace\myprojects
+```
+and run below commands to run the project.
 
 ```
-Give the example
+$ git clone https://github.com/cataclysmuprising/SpringMybatisGenericExample.git
+$ cd SpringMybatisGenericExample
+$ mvn clean test
 ```
-
-And repeat
-
-```
-until finished
-```
-
-End with an example of getting some data out of the system or using it for a little demo
-
-## Running the tests
-
-Explain how to run the automated tests for this system
-
-### Break down into end to end tests
-
-Explain what these tests test and why
-
-```
-Give an example
-```
-
-### And coding style tests
-
-Explain what these tests test and why
-
-```
-Give an example
-```
-
-## Deployment
-
-Add additional notes about how to deploy this on a live system
-
-## Built With
-
-* [Dropwizard](http://www.dropwizard.io/1.0.2/docs/) - The web framework used
-* [Maven](https://maven.apache.org/) - Dependency Management
-* [ROME](https://rometools.github.io/rome/) - Used to generate RSS Feeds
 
 ## Contributing
 
-Please read [CONTRIBUTING.md](https://gist.github.com/PurpleBooth/b24679402957c63ec426) for details on our code of conduct, and the process for submitting pull requests to us.
+Contributions to the project can be done using pull requests. You will be asked to sign a contribution agreement after creating the first one.
 
-## Versioning
 
-We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/your/project/tags). 
+## Author
 
-## Authors
-
-* **Billie Thompson** - *Initial work* - [PurpleBooth](https://github.com/PurpleBooth)
-
-See also the list of [contributors](https://github.com/your/project/contributors) who participated in this project.
+* **Cataclysm** - *Senior Web Programmer* - [Programmer at T3K Technology](http://www.t3ktechnology.com/)
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details
+This project is licensed  under the Apache License, Version 2.0 (the "License"). 
+You may obtain a copy of the License at
+
+http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.
 
 ## Acknowledgments
 
-* Hat tip to anyone who's code was used
-* Inspiration
-* etc
+As I said *This project aim for absolute beginners..* because I am still a newbie on both Spring and Mybatis. So if you found some weakpoints,errors or bad pratices, please get a chance of helping a noob. Every suggestions would be really appreciated. If you have some questions about this project ,you can leave messages on this hub or you can reach me via direct email rage.cataclysm@gmail.com.
+
